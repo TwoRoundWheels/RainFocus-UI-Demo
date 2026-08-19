@@ -1,0 +1,85 @@
+@use "sass:color";
+@use '../../styles.scss';
+
+.page-header {
+    width: 100%;
+    padding: 40px 48px 40px 48px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.header-container {
+     display: flex;
+     flex-direction: row;
+     justify-content: flex-start;
+     align-items: center;
+     gap: 10px;
+     width: 100%;
+     flex-wrap: wrap;
+    
+    button {
+        background-color: styles.$primary-purple;
+        border: none;
+        border-radius: 6px;
+        color: #fff;
+        padding: 6px 16px;
+        margin-top: 5px;
+        margin-left: auto;
+        font-size: 14px;
+        &:hover {
+            background-color: color.adjust(styles.$primary-purple, $lightness: 10%)
+        }
+    }
+}
+
+.hamburger-button {
+    display: none;
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    width: 40px;
+    height: 32px;
+    background: transparent;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.hamburger-line {
+    display: block;
+    height: 2px;
+    background: #111;
+    margin: 4px 0;
+    border-radius: 2px;
+}
+
+@media (max-width: 959px) {
+    .hamburger-button {
+        display: block;
+    }
+
+    .header-container {
+        padding-left: 56px; /* to account for mobile menu icon */
+
+        button {
+            margin-right: 10px;
+        }
+    }
+}
+
+.header-details-text {
+    // display: flex;
+    // text-align: left;
+    // justify-content: space-between;
+    // align-items: flex-start;
+    // flex-direction: column;
+    h1{
+        margin-top: 0;
+        margin-bottom: 10px;
+        font-weight: 100;
+    }
+    p {
+        margin-top: 5px;
+        margin-bottom: 0px;
+    }
+}

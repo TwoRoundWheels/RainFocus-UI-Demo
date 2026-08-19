@@ -1,0 +1,36 @@
+@use '../../styles.scss';
+
+.attendee-registration-card {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.attendee-registration-anchor {
+
+    .title {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5ch;
+        white-space: nowrap;
+
+        img {
+            display: inline-block;
+            height: 1.2em;
+            width: auto;
+        }
+
+        h3 {
+            font-size: 14px;
+            margin: 0;
+            display: inline-block;
+            vertical-align: middle;
+            font-weight: 600;
+        }
+    }
+
+    .attendee-registration-text {
+        margin-top: 4px;
+        font-size: 12px;
+    }
+}

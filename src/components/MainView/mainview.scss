@@ -1,0 +1,91 @@
+.mainview-header {
+    border-bottom: 1px solid #ccc;
+}
+
+.base-settings-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 80px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.base-setting-item-title {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.base-setting-item-text {
+    margin-top: 5px;
+    font-size: 12px;
+    max-width: 192px;
+    word-break: normal;
+}
+
+.attendee-module-step-text {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.attendee-title {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.attendee-workflows-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    align-items: center;
+    max-width: 1230px;
+}
+
+.add-registration-card {
+    width: 255px;
+    height: 52px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 20px;
+    text-align: center;
+}
+
+.add-registration-text {
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+.attendee-portal-card {
+    width: 255px;
+    height: 52px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 20px;
+
+    img {
+        display: inline-block;
+        height: 1.2em;
+        width: auto;
+        vertical-align: middle;
+    }
+
+    h3 {
+        font-size: 14px;
+        margin: 0 0 0 7px;
+        display: inline-block;
+        vertical-align: middle;
+        font-weight: 600;
+    }
+}
+
+.attendee-portal-text {
+    margin-top: 4px;
+    font-size: 12px;
+}

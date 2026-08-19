@@ -1,0 +1,35 @@
+@use './styles.scss';
+
+#root {
+    display: flex;
+    flex-direction: row;
+}
+
+body {
+    max-width: 1400px;
+    min-height: 100vh;
+    color: styles.$primary-text;
+    font-family: 'Inter', sans-serif;
+    
+    a {
+        color: styles.$primary-text;
+        text-decoration: none;
+    }
+}
+
+.main-view-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.sidebar-backdrop {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.3);
+    z-index: 1100;
+    opacity: 1;
+}
